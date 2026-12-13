@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 108" width="1000" height="108" role="img" aria-label="语音输入 → 语音识别 → Agent → 语音播报">
+<style>
+@keyframes signal{0%{opacity:0;transform:translateX(0)}5%{opacity:1}24%{opacity:1}30%,100%{opacity:0;transform:translateX(72px)}}
+@keyframes pulse{0%,30%,100%{opacity:.1}8%,16%{opacity:.85}}
+@keyframes wait{0%,100%{opacity:1}50%{opacity:.28}}
+.flash{animation:pulse 5s ease-in-out infinite}.dot{animation:signal 5s linear infinite}.blink{animation:wait 2.3s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){svg *{animation:none!important}.dot{display:none}.flash{opacity:.35}}
+</style>
+<rect width="1000" height="108" rx="18" fill="#101a32"/><g transform="translate(124 54)">
+<rect class="flash" x="-98" y="-34" rx="14" width="196" height="68" stroke="#79f5da" stroke-width="2" fill="none" style="animation-delay:-5s"/>
+<path transform="translate(-62)" d="M-13 4v-8m6 14v-20m7 26v-32m7 25v-18m6 13v-8" fill="none" stroke="#79f5da" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="21" y="9" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="600" fill="#f4f7ff" text-anchor="middle">语音输入</text><g transform="translate(94 0)"><path d="M11 0h40m-7 -7 7 7-7 7" fill="none" stroke="#7287ac" stroke-width="2.8" stroke-linecap="round"/><circle class="dot" cy="0" r="4.8" fill="#79f5da" opacity="0" style="animation-delay:-4.52s"/></g></g><g transform="translate(374 54)">
+<rect class="flash" x="-98" y="-34" rx="14" width="196" height="68" stroke="#79f5da" stroke-width="2" fill="none" style="animation-delay:-3.8200000000000003s"/>
+<path transform="translate(-62)" d="M-14 -9h28M0 -9v20m-6 0H6" fill="none" stroke="#79f5da" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="21" y="9" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="600" fill="#f4f7ff" text-anchor="middle">语音识别</text><g transform="translate(94 0)"><path d="M11 0h40m-7 -7 7 7-7 7" fill="none" stroke="#7287ac" stroke-width="2.8" stroke-linecap="round"/><circle class="dot" cy="0" r="4.8" fill="#79f5da" opacity="0" style="animation-delay:-3.3400000000000003s"/></g></g><g transform="translate(624 54)">
+<rect class="flash" x="-98" y="-34" rx="14" width="196" height="68" stroke="#79f5da" stroke-width="2" fill="none" style="animation-delay:-2.64s"/>
+<path transform="translate(-62)" d="M-15 -8h30v20h-30zM0 -14v6m-7 8v4M7 0v4" fill="none" stroke="#79f5da" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="21" y="9" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="600" fill="#f4f7ff" text-anchor="middle">Agent</text><g transform="translate(94 0)"><path d="M11 0h40m-7 -7 7 7-7 7" fill="none" stroke="#7287ac" stroke-width="2.8" stroke-linecap="round"/><circle class="dot" cy="0" r="4.8" fill="#79f5da" opacity="0" style="animation-delay:-2.16s"/></g></g><g transform="translate(874 54)">
+<rect class="flash" x="-98" y="-34" rx="14" width="196" height="68" stroke="#79f5da" stroke-width="2" fill="none" style="animation-delay:-1.46s"/>
+<path transform="translate(-62)" d="M-15 -5h6l9 -8v26l-9 -8h-6zm22 -2q7 7 0 14m6 -19q11 12 0 24" fill="none" stroke="#79f5da" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="21" y="9" font-family="Segoe UI,Microsoft YaHei,PingFang SC,sans-serif" font-size="26" font-weight="600" fill="#f4f7ff" text-anchor="middle">语音播报</text></g></svg>
